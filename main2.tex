@@ -1,0 +1,234 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage[backend=biber,style=numeric,sorting=ydnt,defernumbers=true]{biblatex}
+\geometry{margin=1.7cm}
+\addbibresource{publicaciones.bib}
+\defbibenvironment{bibliography}
+  {\begin{enumerate}[leftmargin=1.4em]}
+  {\end{enumerate}}
+  {\item}
+\DeclareBibliographyDriver{article}{%
+  \printtext[bold]{\printfield{title}}%
+  \iffieldundef{doi}
+    {}
+    {\setunit{\space}%
+     \printtext{DOI: \href{https://doi.org/\thefield{doi}}{\thefield{doi}}}}%
+  \setunit{\space}%
+  \printtext{(\printfield{year})}%
+  \finentry
+}
+
+\definecolor{main}{RGB}{0,70,140}
+
+\titleformat{\section}
+{\color{main}\large\bfseries}
+{}{0em}{}[\titlerule]
+
+\setlist[itemize]{noitemsep,topsep=2pt,leftmargin=1.2em}
+\pagestyle{empty}
+
+\begin{document}
+
+%==========================
+% NOMBRE
+%==========================
+
+{\LARGE\textbf{MAXWELL ARBEY SALAZAR GUILCAMAIGUA}}
+
+Ingeniero en Mecatrónica | MSc en Robótica | Docente Investigador
+
+\vspace{4pt}
+
+smaxwellarbey@gmail.com \quad +593984700902 \quad maxwellsalazar@outlook.com  
+
+ORCID: \href{https://orcid.org/0000-0002-8454-3306}{0000-0002-8454-3306}  
+Google Scholar: \href{https://scholar.google.com/citations?user=DxAeJ5cAAAAJ}{Perfil académico}
+
+\vspace{6pt}
+\hrule
+
+%==========================
+\section*{Perfil Profesional}
+
+Ingeniero en Mecatrónica con Maestría en Robótica obtenida en Reino Unido.
+Docente universitario con experiencia en enseñanza de electrónica,
+control industrial, microcontroladores, Modelado CAD, energías renovables,
+robótica aplicada e investigación científica.
+
+Autor de libros técnicos y artículos científicos indexados.
+Experiencia en educación presencial, híbrida y virtual,
+desarrollo de material académico, tutoría de tesis,
+proyectos de vinculación y desarrollo tecnológico.
+
+%==========================
+\section*{Formación Académica}
+
+\textbf{Master of Science in Robotics}  
+University of Plymouth, Reino Unido \hfill 2017--2018
+
+\textbf{Ingeniero en Mecatrónica}  
+Universidad de las Fuerzas Armadas ESPE, Ecuador \hfill 2008--2015
+
+%==========================
+\section*{Experiencia Docente}
+
+\textbf{Docente Tiempo Completo — Instituto Tecnológico Superior Rumiñahui} \hfill 2023--Actualidad
+
+\begin{itemize}
+\item Electrónica analógica, PLC, CAD 3D, máquinas eléctricas, control de procesos, matematica aplicada.
+\item Microcontroladores, mantenimiento electrónico, energías ambientales, física general, trigonometria.
+\item Tutor de proyectos de titulación y prácticas preprofesionales. Elaboración de sílabos, guías didácticas y producción científica.
+\end{itemize}
+
+\textbf{Docente Universitario — Universidad Metropolitana} \hfill 2021--2023
+
+\begin{itemize}
+\item Redes de computadoras, comunicaciones inalámbricas.
+\item Calidad de software y fundamentos matemáticos.
+\item Experiencia en educación híbrida y evaluación por competencias.
+\end{itemize}
+
+%==========================
+\section*{Experiencia Profesional}
+
+\textbf{Emprendedor Tecnológico — Robótica e Impresión 3D} \hfill 2021--Actualidad
+
+Desarrollo de soluciones CAD, impresión 3D, corte láser,
+prototipado tecnológico y robótica aplicada.
+
+\vspace{4pt}
+
+\textbf{Supervisor Comercial — Coppola del Ecuador} \hfill 2020--2021
+
+Gestión de inventarios, mantenimiento web, ventas técnicas y mantenimiento de equipos de seguridad industrial.
+
+\vspace{4pt}
+
+\textbf{Tutor de tesis independiente} \hfill 2019--2021
+
+Asesoría metodológica, normas APA y apoyo académico.
+
+\vspace{4pt}
+
+\textbf{Ingeniero de mantenimiento — Coppola del Ecuador} \hfill 2015--2016
+
+Mantenimiento industrial y diagnóstico de maquinaria.
+
+
+%==========================
+\section*{Proyectos de Investigación}
+
+\begin{enumerate}[leftmargin=1.4em]
+
+\item \textbf{Construcción de prótesis robótica}  
+Director del proyecto — Instituto Tecnológico Superior Rumiñahui \hfill 2024--2025
+
+\item \textbf{Diseño y construcción de prototipo de robot recolector de frutas}  
+Director del proyecto — Instituto Tecnológico Superior Rumiñahui \hfill 2024--2025
+
+\item \textbf{Diseño y desarrollo de un sistema robótico de recolección de frutos por visión artificial con estrategias de eficiencia energética}  
+Director del proyecto — Instituto Tecnológico Superior Rumiñahui \hfill 2025--2026
+
+\end{enumerate}
+
+%==========================
+\section*{Producción Académica}
+
+\textbf{Libros técnicos}
+
+\begin{enumerate}[leftmargin=1.4em]
+\item \textbf{Control Industrial con CADESIMU. Guía para Principiantes} (2025)\\
+ISBN: 978-9942-560-16-2
+DOI: \href{https://doi.org/10.58594/JMUI6903}{10.58594/JMUI6903}
+
+\item \textbf{Fundamentos y prácticas de la gestión ambiental en el siglo XXI} (2025)\\
+ISBN: 978-9942-560-12-4
+DOI: \href{https://doi.org/10.58594/LRJB9736}{10.58594/LRJB9736}
+
+\item \textbf{Introducción a la programación con Arduino} (2025)\\
+ISBN: 978-9942-560-00-1
+DOI: \href{https://doi.org/10.58594/AKCA8387}{10.58594/AKCA8387}
+
+\item \textbf{Robótica: el legado de los autómatas y el auge de la inteligencia artificial} (2024)\\
+ISBN: 978-9942-7189-8-3
+DOI: \href{https://doi.org/10.58594/XDJS7145}{10.58594/XDJS7145}
+
+\item \textbf{Impresión 3D: desde el diseño hasta la realidad} (2024)\\
+ISBN: 978-9942-7189-5-2
+DOI: \href{https://doi.org/10.58594/XERV7893}{10.58594/XERV7893}
+
+\end{enumerate}
+
+\vspace{6pt}
+
+\textbf{Artículos científicos indexados}
+
+\nocite{*}
+\printbibliography[heading=none,type=article]
+%==========================
+\section*{Cursos impartidos}
+
+Modelamiento e impresión 3D — Instituto Tecnológico Superior Rumiñahui (2024)
+
+Matemática Básica Intensiva — Universidad Metropolitana (2023)
+
+Cálculo Diferencial e Integral — Universidad Metropolitana (2023)
+
+Robótica en Medicina — Universidad Metropolitana (2022)
+
+%==========================
+\section*{Competencias Técnicas}
+
+SolidWorks, AutoCAD, Fusion 360, MATLAB, LabVIEW, Python, C/C++, Java,
+Arduino, Raspberry Pi, Android Studio, Proteus, Multisim.
+
+%==========================
+%==========================
+\section*{Formación Complementaria y Certificaciones}
+
+\textbf{Diplomados y formación especializada}
+
+\begin{itemize}
+\item Diplomado en Formulación y Gestión de Proyectos de Investigación — Politécnico Superior de Colombia \hfill 2020
+\item Programación en Python (180 h) — Edutin Academy \hfill 2024
+\item Fundamentos profesionales en redes de computadoras (140 h) — Edutin Academy \hfill 2022
+\item Administrador de Base de Datos MySQL (86 h) — Edutin Academy \hfill 2022
+\item Base de Datos (79 h) — Edutin Academy \hfill 2022
+\end{itemize}
+
+\textbf{Certificaciones técnicas}
+
+\begin{itemize}
+\item Python Essentials 1 (40 h) — Cisco Networking Academy \hfill 2025
+\item UiPath RPA Automatización Robótica (25 h) — Udemy \hfill 2023
+\item Principios básicos de IoT (20 h) — Fundación Telefónica Movistar \hfill 2021
+\item Introducción a la Seguridad Cibernética (20 h) — Cisco Networking Academy \hfill 2020
+\item IA para Todos (20 h) — Deeplearning.ai / Coursera \hfill 2020
+\item Programador Java (48 h) — Edutin Academy \hfill 2020
+\item Desarrollo de Aplicaciones Móviles (40 h) — Google Activate \hfill 2020
+\end{itemize}
+
+\textbf{Otros cursos relevantes}
+
+\begin{itemize}
+\item Programación de Robots con ROS — Udemy \hfill 2024
+\item Power Automate Desktop RPA — Udemy \hfill 2024
+\item Design Thinking — IEP \hfill 2020
+\item Introducción al Desarrollo Web — Google Activate \hfill 2020
+\item Introducción a Energías Renovables — Solar Energy International \hfill 2020
+\end{itemize}
+
+
+\section*{Idiomas}
+
+Español (Nativo) \qquad Inglés (Avanzado)
+
+\end{document}
